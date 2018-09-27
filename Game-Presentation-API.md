@@ -99,4 +99,23 @@ camSfxId:
 
 PS：放置物件和移除物件不用transition效果，直接做就行。
 放置物件一开始把alpha值设成0或者invisible，进场、退场效果专门用transition来做
+
+// init scene with img0 as 1 at (100, 0, 0)
+addImg(1, 0);
+setImgAttr(0, 1, 100, 0, 0);
+// wait 1 second
+wait(1000);
+// move 1 to (20, 20, 10) in 0.5 second, sine out
+// fade in another img0 as 2 at (10, 20, 10) in second, sine in
+setImgAttrEased(0, 1, 0.5f, 1, 20, 20, 10);
+addImg(2, 0);
+setImgAttr(2, 1, 20, 20, 10);
+setImgAttrEased(0, 4, 0.5f, 1, 1);
+// wait for previous transitions to finish
+wait(-1);
+// fade out all imgs in 2 seconds, cubic out
+setImgAttrEased(-1, 4, 2, 7, 0);
+// destroy all imgs when fade out finishes
+wait(-1);
+rmImg(-1);
 ```
