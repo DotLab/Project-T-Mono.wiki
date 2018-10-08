@@ -1,36 +1,47 @@
 ```csharp
-easingType:
-    0: sine in
-    1: sine out
-    2: sine inout
-    3: quad in
-    4: quad out
-    5: quad inout
-    6: cubic in
-    7: cubic out
-    8: cubic inout
-    9: quart in
-    10: quart out
-    11: quart inout
-    12: quint in
-    13: quint out
-    14: quint inout
-    15: expo in
-    16: expo out
-    17: expo inout
-    18: circ in
-    19: circ out
-    20: circ inout
-    21: back in
-    22: back out
-    23: back inout
-    24: elastic in
-    25: elastic out
-    26: elastic inout
-    27: bounce in
-    28: bounce out
-    29: bounce inout
-    30: linear
+enum easingType {
+	Linear = 4, 
+
+	QuadIn = 9,
+	QuadOut = 10,
+	QuadInOut = 11,
+
+	CubicIn = 13,
+	CubicOut = 14,
+	CubicInOut = 15,
+
+	QuartIn = 17,
+	QuartOut = 18,
+	QuartInOut = 19,
+
+	QuintIn = 21,
+	QuintOut = 22,
+	QuintInOut = 23,
+
+	SineIn = 25,
+	SineOut = 26,
+	SineInOut = 27,
+
+	ExpoIn = 29,
+	ExpoOut = 30,
+	ExpoInOut = 31,
+
+	CircIn = 33,
+	CircOut = 34,
+	CircInOut = 35,
+
+	BackIn = 37,
+	BackOut = 38,
+	BackInOut = 39,
+
+	ElasticIn = 41,
+	ElasticOut = 42,
+	ElasticInOut = 43,
+
+	BounceIn = 45,
+	BounceOut = 46,
+	BounceInOut = 47,
+}
 
 imgAttrId:
     0: interactable (bool isInteractable)
