@@ -115,7 +115,7 @@ PS：放置物件和移除物件不用transition效果，直接做就行。
 addImg(1, 0);
 setImgAttr(1, 1, 100, 0, 0);
 // wait 1 second
-wait(1000);
+wait(1);
 // move 1 to (20, 20, 10) in 0.5 second, sine out
 // fade in another img0 as 2 at (10, 20, 10) in second, sine in
 setImgAttrEased(1, 1, 0.5f, 1, 20, 20, 10);
